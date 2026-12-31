@@ -1,0 +1,60 @@
+# Local configuration and credentials
+.env
+.env.*
+.npmrc
+.netlify/
+.aws/
+.ssh/
+secrets/
+credentials/
+credentials*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Local records, backups and exports
+data/
+exports/
+backups/
+*.db
+*.db-*
+*.sqlite*
+*.sql
+*.csv
+*.bak
+openstock*.json
+
+# Browser profiles and test output
+browser-profile*/
+chrome-profile*/
+chromium-profile*/
+edge-profile*/
+user-data-dir/
+User Data/
+Default/
+Profile [0-9]*/
+Local State
+screenshots/
+openstock-preview-*.png
+test-results/
+playwright-report/
+coverage/
+
+# Dependencies, logs and generated files
+node_modules/
+dist/
+build/
+.cache/
+tmp/
+logs/
+*.log
+*.log.*
+*.tmp
+*.pdf
+*.zip
+.DS_Store
+Thumbs.db
